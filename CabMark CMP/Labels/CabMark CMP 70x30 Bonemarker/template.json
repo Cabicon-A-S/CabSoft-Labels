@@ -9,10 +9,10 @@
     "label-width": 30,
     "label-height": 60,
     "liner-width": 70,
-    "margin-left": 5.5,
-    "margin-right": 4.5,
-    "rowspacing": 10,
-    "colspacing": 0.3,
+    "margin-left": 5,
+    "margin-right": 5,
+    "rowspacing": 11.12,
+    "colspacing": 0,
     "columns": 2
   },
   "print": {
