@@ -1,19 +1,19 @@
 {
   "identity": {
     "itemno": "0",
-    "description": "CabMark CMP 40x25 Oktav",
-    "subcategory": "Oktav",
+    "description": "CabMark CMP 30x24 Octave",
+    "subcategory": "Octave",
     "status": "wip"
   },
   "geometry": {
-    "label-width": 40,
-    "label-height": 23,
-    "liner-width": 48,
-    "margin-left": 4,
-    "margin-right": 4,
-    "rowspacing": 0,
-    "colspacing": 0,
-    "columns": 1
+    "label-width": 30,
+    "label-height": 13,
+    "liner-width": 72,
+    "margin-left": 6,
+    "margin-right": 6,
+    "rowspacing": 2,
+    "colspacing": 1,
+    "columns": 2
   },
   "print": {
     "sensor-type": "gap",

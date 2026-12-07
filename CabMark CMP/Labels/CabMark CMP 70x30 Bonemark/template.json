@@ -1,18 +1,18 @@
 {
   "identity": {
     "itemno": "0",
-    "description": "CabMark CMP 30x24 Oktav",
-    "subcategory": "Oktav",
+    "description": "CabMark CMP 70x30 Bonemark",
+    "subcategory": "Bonemark",
     "status": "wip"
   },
   "geometry": {
     "label-width": 30,
-    "label-height": 13,
-    "liner-width": 72,
-    "margin-left": 6,
-    "margin-right": 6,
-    "rowspacing": 2,
-    "colspacing": 1,
+    "label-height": 60,
+    "liner-width": 70,
+    "margin-left": 5,
+    "margin-right": 5,
+    "rowspacing": 11.12,
+    "colspacing": 0,
     "columns": 2
   },
   "print": {
